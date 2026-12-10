@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Practical, ready-to-use digital tools that help UK sole traders organise their business and look professional.">
+<title>SoloFlow Kits — Less admin. More business.</title>
+<style>
+:root{--ink:#17211d;--muted:#66736c;--cream:#f6f7f2;--white:#fff;--green:#1e6b50;--lime:#d8f078;--line:#e3e9e2;--dark:#13251d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{padding:22px 0;border-bottom:1px solid var(--line);background:#f6f7f2}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;letter-spacing:-.7px;font-size:21px;display:flex;align-items:center;gap:10px}.mark{width:34px;height:34px;border-radius:11px;background:var(--green);color:white;display:grid;place-items:center;font-weight:900}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 19px;font-weight:750;font-size:14px;background:var(--green);color:white;border:0;cursor:pointer}.navcta:hover,.btn:hover{background:#164f3b}.hero{padding:82px 0 74px;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.8px;font-weight:850;color:var(--green)}h1{font-size:clamp(42px,6vw,68px);line-height:1.02;letter-spacing:-3px;margin:16px 0 20px;max-width:650px}.hero p{font-size:18px;color:var(--muted);max-width:550px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn.secondary{background:transparent;color:var(--ink);border:1px solid #cbd5cd}.trust{margin-top:24px;color:var(--muted);font-size:12px}.visual{background:var(--dark);border-radius:28px;padding:28px;min-height:380px;position:relative;overflow:hidden;color:white;box-shadow:0 22px 60px #14271b20}.visual:before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:#294c39;right:-85px;top:-100px}.visual-top{display:flex;justify-content:space-between;position:relative;font-size:12px;color:#c5d4ca}.visual h2{position:relative;font-size:32px;line-height:1.1;letter-spacing:-1px;max-width:280px;margin:48px 0 25px}.mini-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:10px}.mini{background:#ffffff12;border:1px solid #ffffff20;padding:15px;border-radius:15px}.mini strong{display:block;font-size:14px}.mini span{font-size:11px;color:#c5d4ca}.visual-foot{position:relative;margin-top:20px;background:var(--lime);color:var(--dark);padding:12px 15px;border-radius:12px;font-size:12px;font-weight:800}
+section{padding:70px 0}.section-head{max-width:650px;margin-bottom:30px}.section-head h2{font-size:clamp(30px,4vw,42px);letter-spacing:-1.6px;line-height:1.1;margin:10px 0}.section-head p{color:var(--muted);margin:0}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.product{background:white;border:1px solid var(--line);border-radius:19px;padding:20px;display:flex;flex-direction:column;min-height:280px}.product-icon{height:52px;width:52px;border-radius:15px;background:#eef5e8;display:grid;place-items:center;font-size:25px;margin-bottom:20px}.product h3{font-size:17px;margin:0 0 8px;letter-spacing:-.3px}.product p{font-size:13px;color:var(--muted);margin:0 0 18px}.price-row{margin-top:auto;display:flex;justify-content:space-between;align-items:center}.price{font-weight:850;font-size:18px}.small-link{font-size:12px;color:var(--green);font-weight:800}.band{background:#eaf0e5}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:24px;background:#fff;border-radius:18px}.num{font-size:12px;color:var(--green);font-weight:900;letter-spacing:1px}.step h3{margin:10px 0 6px}.step p{margin:0;color:var(--muted);font-size:14px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about-card{background:var(--dark);color:white;padding:30px;border-radius:22px}.about-card p{color:#cad7ce}.about-card strong{color:var(--lime)}.faq{max-width:780px}.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{font-weight:750;cursor:pointer}.faq details p{color:var(--muted);font-size:14px}.cta{background:var(--green);color:white;border-radius:24px;padding:42px;display:flex;justify-content:space-between;align-items:center;gap:25px}.cta h2{font-size:32px;line-height:1.1;letter-spacing:-1px;margin:0 0 8px}.cta p{margin:0;color:#d6e7dd}.cta .btn{background:var(--lime);color:var(--dark);white-space:nowrap}footer{padding:35px 0;color:var(--muted);font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.notice{font-size:12px;color:var(--muted);background:#fff8df;border:1px solid #eee2b4;padding:13px 16px;border-radius:12px;margin-top:22px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px;padding-top:55px}.visual{min-height:330px}.products{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.navlinks{display:none}}
+@media(max-width:540px){.wrap{width:min(100% - 28px,1120px)}.hero{padding:45px 0}.products,.steps{grid-template-columns:1fr}.product{min-height:230px}section{padding:52px 0}.cta{padding:28px;display:block}.cta .btn{margin-top:20px}h1{letter-spacing:-2px}.visual{padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="mark">S</span> SoloFlow Kits</a>
+<nav class="navlinks"><a href="#kits">Digital kits</a><a href="#how">How it works</a><a href="#about">About</a><a href="#faq">FAQs</a></nav>
+<a class="navcta" href="#kits">Explore the kits</a>
+</div></header>
+<main>
+<div class="wrap hero">
+<div>
+<div class="eyebrow">Made for UK sole traders</div>
+<h1>Less admin.<br>More business.</h1>
+<p>Simple, ready-to-use digital tools to help you quote jobs, organise customers and keep your business moving — without starting from a blank page.</p>
+<div class="hero-actions"><a class="btn" href="#kits">Explore digital kits ↗</a><a class="btn secondary" href="#how">See how it works</a></div>
+<div class="trust">Instant digital access · Practical templates · Built for busy small businesses</div>
+</div>
+<div class="visual" aria-label="Preview of digital business templates">
+<div class="visual-top"><span>SOLOFLOW TOOLKIT</span><span>01 / ORGANISE</span></div>
+<h2>Your business,<br>running smoother.</h2>
+<div class="mini-grid">
+<div class="mini"><strong>Quotes & invoices</strong><span>Look professional</span></div>
+<div class="mini"><strong>Job tracker</strong><span>Stay organised</span></div>
+<div class="mini"><strong>Customer messages</strong><span>Follow up faster</span></div>
+<div class="mini"><strong>Content planner</strong><span>Show up online</span></div>
+</div>
+<div class="visual-foot">DOWNLOAD. CUSTOMISE. GET BACK TO WORK.</div>
+</div>
+</div>
+<section id="kits"><div class="wrap">
+<div class="section-head"><div class="eyebrow">The digital shop</div><h2>Small tools. Big time-savers.</h2><p>Pick a practical kit, download it and customise it to suit the way you work.</p></div>
+<div class="products">
+<article class="product"><div class="product-icon">🧾</div><h3>Quote & Invoice Starter</h3><p>Clean, editable quote and invoice templates to help you present your work professionally.</p><div class="price-row"><span class="price">£7.99</span><a class="small-link" href="#launch">Coming soon ↗</a></div></article>
+<article class="product"><div class="product-icon">📋</div><h3>Business Organiser Kit</h3><p>A simple customer, job and payment tracker to keep the moving parts in one place.</p><div class="price-row"><span class="price">£12.99</span><a class="small-link" href="https://payhip.com/b/ieKOv" target="_blank" rel="noopener">Buy now ↗</a></div></article>
+<article class="product"><div class="product-icon">📱</div><h3>Social Content Pack</h3><p>Reusable post prompts, caption starters and a content planner for local businesses.</p><div class="price-row"><span class="price">£9.99</span><a class="small-link" href="#launch">Coming soon ↗</a></div></article>
+<article class="product"><div class="product-icon">🚀</div><h3>Solo Business Bundle</h3><p>A practical starter collection combining the essentials in one convenient download.</p><div class="price-row"><span class="price">£19.99</span><a class="small-link" href="#launch">Coming soon ↗</a></div></article>
+</div>
+<div class="notice" id="launch"><strong>More kits are on the way:</strong> The Business Organiser Kit is available now. The other kits will be added as they are completed.</div>
+</div></section>
+<section class="band" id="how"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Simple by design</div><h2>From download to done.</h2><p>No subscriptions required to use a template. Buy once, download and adapt it to your business.</p></div>
+<div class="steps">
+<div class="step"><div class="num">STEP 01</div><h3>Choose your kit</h3><p>Find the tool that solves an everyday admin or marketing headache.</p></div>
+<div class="step"><div class="num">STEP 02</div><h3>Pay securely</h3><p>Pay securely through our digital-download checkout partner.</p></div>
+<div class="step"><div class="num">STEP 03</div><h3>Download instantly</h3><p>Get your files and customise them for your own business workflow.</p></div>
+</div>
+</div></section>
+<section id="about"><div class="wrap about-grid">
+<div><div class="eyebrow">Why SoloFlow</div><div class="section-head"><h2>Built for people who are busy doing the actual work.</h2><p>Running a small business means juggling customers, jobs, admin and marketing. SoloFlow Kits aims to make the repetitive bits easier with straightforward resources you can put to work quickly.</p></div></div>
+<div class="about-card"><div class="eyebrow" style="color:#d8f078">OUR PROMISE</div><h2>Useful, clear and easy to customise.</h2><p>We focus on practical starting points — not complicated software or empty promises. <strong>You stay in control</strong> of your business, your customer information and the way you use each template.</p></div>
+</div></section>
+<section id="faq"><div class="wrap faq"><div class="section-head"><div class="eyebrow">Good to know</div><h2>Frequently asked questions</h2></div>
+<details><summary>Are these physical products?</summary><p>No. The planned products are digital downloads. Nothing is posted to your address.</p></details>
+<details><summary>Can I edit the templates?</summary><p>The final product listings will state the included file formats and what software you need. Check compatibility before purchasing.</p></details>
+<details><summary>Are the templates legal, tax or accounting advice?</summary><p>No. They are general business organisation resources, not legal, tax, accounting or financial advice. Get professional advice where you need it.</p></details>
+<details><summary>When will checkout be available?</summary><p>The Business Organiser Kit is available now. Other kits will be listed here as they are ready.</p></details>
+</div></section>
+<div class="wrap"><div class="cta"><div><h2>Make the admin feel lighter.</h2><p>Explore practical tools for your next step in business.</p></div><a class="btn" href="#kits">Browse the kits ↗</a></div></div>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 SoloFlow Kits. All rights reserved.</span><span>Digital resources for independent businesses · United Kingdom</span></div></footer>
+</body></html>
